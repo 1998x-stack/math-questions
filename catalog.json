@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "sets": [
+    {
+      "id": "sh-g05-2023-24-s2-final-01",
+      "path": "questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/01-number-algebra.html",
+      "title": "数与代数 · 概念辨析",
+      "count": 20,
+      "minutes": 15,
+      "stage": "小学",
+      "grade": "五年级下",
+      "curriculum": "上海沪教版",
+      "difficulty": "基础",
+      "topic": "数与代数",
+      "description": "小数运算规律、正负数、字母表示数、循环小数与可能性",
+      "source_type": "adapted",
+      "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
+      "version": 1
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02",
+      "path": "questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/02-computation.html",
+      "title": "计算能力 · 专项训练",
+      "count": 20,
+      "minutes": 20,
+      "stage": "小学",
+      "grade": "五年级下",
+      "curriculum": "上海沪教版",
+      "difficulty": "进阶",
+      "topic": "计算",
+      "description": "口算、竖式、混合运算、巧算、解方程",
+      "source_type": "adapted",
+      "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
+      "version": 1
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-03",
+      "path": "questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/03-geometry-applications.html",
+      "title": "几何与应用 · 综合训练",
+      "count": 20,
+      "minutes": 25,
+      "stage": "小学",
+      "grade": "五年级下",
+      "curriculum": "上海沪教版",
+      "difficulty": "综合",
+      "topic": "几何与应用",
+      "description": "面积、体积、排水法、包装、平均数、计费",
+      "source_type": "adapted",
+      "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
+      "version": 1
+    },
+    {
+      "id": "topic-product-notation-01",
+      "path": "questions/topics/sequences/product-notation/01-practice.html",
+      "title": "累乘符号 · 专项练习",
+      "count": 15,
+      "minutes": 12,
+      "stage": "跨年级",
+      "grade": "拓展",
+      "curriculum": "不限",
+      "difficulty": "渐进",
+      "topic": "数列与符号",
+      "description": "累乘展开、奇偶数、上下限、等价变换",
+      "source_type": "original",
+      "source": "本次累乘符号教学扩展",
+      "version": 1
+    }
+  ]
+}
