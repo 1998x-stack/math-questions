@@ -24,7 +24,11 @@
       ],
       "answer": 1,
       "explanation": "4 × 3 = 12；两个因数各有一位小数，积有两位小数，因此是 0.12。",
-      "source_ref": "原创 Q01"
+      "source_ref": "原创 Q01",
+      "difficulty": "基础",
+      "tags": [
+        "小数乘法"
+      ]
     },
     {
       "id": "demo-decimal-multiplication-01-q02",
@@ -38,7 +42,12 @@
       ],
       "answer": 2,
       "explanation": "第一个因数扩大 10 倍，第二个缩小 10 倍，积保持 1.2 不变。",
-      "source_ref": "原创 Q02"
+      "source_ref": "原创 Q02",
+      "difficulty": "基础",
+      "tags": [
+        "积的变化",
+        "小数乘法"
+      ]
     }
   ]
 }

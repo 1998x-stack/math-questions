@@ -43,7 +43,7 @@ def validate(data):
     seen = set()
     prompts = set()
     for i, q in enumerate(qs, 1):
-        require(isinstance(q, dict) and set(QFIELDS) <= set(q) <= set(QFIELDS) | {"diagram"}, f"Q{i}: fields")
+        require(isinstance(q, dict) and set(QFIELDS) <= set(q) <= set(QFIELDS) | {"diagram", "tags", "difficulty"}, f"Q{i}: fields")
         for field in QFIELDS:
             if field not in ("options", "answer"):
                 plain(q[field], f"Q{i} {field}")
@@ -59,6 +59,11 @@ def validate(data):
             plain(opt, f"Q{i} option")
         require(len(set(map(normalized, opts))) == 4, f"Q{i}: duplicate options")
         require(type(q["answer"]) is int and 0 <= q["answer"] <= 3, f"Q{i}: answer index")
+        if "difficulty" in q:
+            require(q["difficulty"] in ("基础", "进阶", "挑战", "待标注"), f"Q{i}: invalid difficulty")
+        if "tags" in q:
+            tags = q["tags"]
+            require(isinstance(tags, list) and 1 <= len(tags) <= 12 and all(isinstance(t, str) and t.strip() == t and 0 < len(t) <= 80 and not any(ch in t for ch in "<>&\r\n") for t in tags) and len(set(tags)) == len(tags), f"Q{i}: invalid tags")
         if "diagram" in q:
             d = q["diagram"]
             require(isinstance(d, dict) and set(d) == {"alt", "data_uri"}, f"Q{i}: diagram fields")

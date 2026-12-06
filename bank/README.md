@@ -12,3 +12,6 @@
 5. 审查 diff 后提交。Pages 只发布 `dist/` 白名单文件，首次管理员选择 GitHub Actions 发布源。
 
 老的 `question-bank.mjs --write-missing` 是 V1.1 历史提取工具，不再用于新题发布；新数据以 canonical JSON 为准。脚本验证结构和再现性，不能证明答案正确。
+
+## V1.3 · 题目级元数据
+每道题新增 tags（1–12 个知识点标签）和 difficulty（基础/进阶/挑战/待标注）。标签为内容分类，难度为教学估计。题干、图示、选项、解析、ID 和版本均未改变。自动生成 explorer.html 作为题库检索与组卷入口；全部必要内容内嵌，不依赖网络。重复检测为归一化题干和排序选项比较，保留图像 URI 与数学结构，不识别语义等价；答案冲突阻断，重复题组卷只取一题。新增题在 authoring JSON 提供 tags/difficulty，缺省 tag/待标注。

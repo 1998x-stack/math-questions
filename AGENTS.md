@@ -62,3 +62,7 @@ catalog.json + bank/sets/{id}.json 是唯一发布源。questions/、index.html�
 
 ## 10. 复用 Skill
 入口 [.pi/skills/math-quiz-authoring/SKILL.md](.pi/skills/math-quiz-authoring/SKILL.md)。依据任务按需读取 references，不必一次加载全部。Skill 自带模板、输入样例与标准库生成脚本。修改 Skill 时避免同步覆盖已有成品题集；升级后用小样例 smoke test，再以实际浏览器验证。
+
+
+## 11. V1.3 题目级分类与自主组卷
+每题必须有非空 tags（1–12 个、互异）及 difficulty（基础/进阶/挑战/待标注）。教学难度为判断，不是统计值；新题优先显式标注，不确定用待标注。保留原题 ID 与答案；仅标签修订无需变更状态键。生成器自动输出 explorer.html；不得手改生成页面。重复检测保留图形与选项，允许同题多套收录但组卷去重；同内容正确答案冲突阻断。近似题、语义等价、图形误判须人工审校。扩展后跑完整单元及浏览器回归。
