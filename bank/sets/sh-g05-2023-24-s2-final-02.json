@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "id": "sh-g05-2023-24-s2-final-02",
+  "version": 1,
+  "title": "计算能力 · 专项训练",
+  "stage": "小学",
+  "grade": "五年级下",
+  "curriculum": "上海沪教版",
+  "topic": "计算",
+  "difficulty": "进阶",
+  "description": "口算、竖式、混合运算、巧算、解方程",
+  "source_type": "adapted",
+  "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
+  "minutes": 20,
+  "count": 20,
+  "content_format": "legacy-rendered-html-v1",
+  "legacy": {
+    "path": "questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/02-computation.html",
+    "storage_key": "shanghai-grade5-set2-v1"
+  },
+  "questions": [
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q001",
+      "ordinal": 1,
+      "label": "直接计算 · 原卷第 20（1） 题",
+      "source_ref": "原卷第 20（1） 题",
+      "prompt_html": "计算：<span class=\"display math\">1.28＋3.82</span>",
+      "options_html": [
+        "5.1",
+        "5.01",
+        "5.11",
+        "4.1"
+      ],
+      "answer_index": 0,
+      "explanation_html": "小数点对齐相加，1.28＋3.82=5.10。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q002",
+      "ordinal": 2,
+      "label": "直接计算 · 原卷第 20（2） 题",
+      "source_ref": "原卷第 20（2） 题",
+      "prompt_html": "计算：<span class=\"display math\">10－0.98</span>",
+      "options_html": [
+        "9.98",
+        "9.02",
+        "9.12",
+        "9.2"
+      ],
+      "answer_index": 1,
+      "explanation_html": "10.00－0.98=9.02。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q003",
+      "ordinal": 3,
+      "label": "直接计算 · 原卷第 20（3） 题",
+      "source_ref": "原卷第 20（3） 题",
+      "prompt_html": "计算：<span class=\"display math\">0.1－0.1×0.1</span>",
+      "options_html": [
+        "0.09",
+        "0.01",
+        "0.9",
+        "0"
+      ],
+      "answer_index": 0,
+      "explanation_html": "先乘：0.1×0.1=0.01，再减得 0.09。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q004",
+      "ordinal": 4,
+      "label": "直接计算 · 原卷第 20（4） 题",
+      "source_ref": "原卷第 20（4） 题",
+      "prompt_html": "计算：<span class=\"display math\">1.6×50</span>",
+      "options_html": [
+        "800",
+        "8",
+        "80",
+        "75"
+      ],
+      "answer_index": 2,
+      "explanation_html": "1.6×5×10=8×10=80。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q005",
+      "ordinal": 5,
+      "label": "直接计算 · 原卷第 20（5） 题",
+      "source_ref": "原卷第 20（5） 题",
+      "prompt_html": "计算：<span class=\"display math\">1.23÷0.1</span>",
+      "options_html": [
+        "123",
+        "0.123",
+        "1.23",
+        "12.3"
+      ],
+      "answer_index": 3,
+      "explanation_html": "除以 0.1 等于乘 10。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q006",
+      "ordinal": 6,
+      "label": "直接计算 · 原卷第 20（6） 题",
+      "source_ref": "原卷第 20（6） 题",
+      "prompt_html": "计算：<span class=\"display math\">7.8×9＋7.8</span>",
+      "options_html": [
+        "78",
+        "70.2",
+        "70",
+        "85.8"
+      ],
+      "answer_index": 0,
+      "explanation_html": "7.8×(9＋1)=78。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q007",
+      "ordinal": 7,
+      "label": "直接计算 · 原卷第 20（7） 题",
+      "source_ref": "原卷第 20（7） 题",
+      "prompt_html": "计算：<span class=\"display math\">2÷0.05</span>",
+      "options_html": [
+        "400",
+        "40",
+        "4",
+        "0.4"
+      ],
+      "answer_index": 1,
+      "explanation_html": "2÷0.05=200÷5=40。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q008",
+      "ordinal": 8,
+      "label": "直接计算 · 原卷第 20（8） 题",
+      "source_ref": "原卷第 20（8） 题",
+      "prompt_html": "计算：<span class=\"display math\">2.5×1.6</span>",
+      "options_html": [
+        "4",
+        "3.6",
+        "0.4",
+        "40"
+      ],
+      "answer_index": 0,
+      "explanation_html": "25×16=400，两个因数共两位小数，得 4。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q009",
+      "ordinal": 9,
+      "label": "直接计算 · 原卷第 20（9） 题",
+      "source_ref": "原卷第 20（9） 题",
+      "prompt_html": "计算：<span class=\"display math\">10÷1.25×8</span>",
+      "options_html": [
+        "64",
+        "1",
+        "80",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation_html": "同级运算从左向右：10÷1.25=8，再乘 8 得 64。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q010",
+      "ordinal": 10,
+      "label": "竖式计算 · 原卷第 21（1） 题",
+      "source_ref": "原卷第 21（1） 题",
+      "prompt_html": "计算：<span class=\"display math\">7.8×3.05</span>",
+      "options_html": [
+        "23.4",
+        "24.18",
+        "23.79",
+        "237.9"
+      ],
+      "answer_index": 2,
+      "explanation_html": "78×305=23790，共三位小数，得 23.790。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q011",
+      "ordinal": 11,
+      "label": "竖式计算 · 原卷第 21（2） 题",
+      "source_ref": "原卷第 21（2） 题",
+      "prompt_html": "计算：<span class=\"display math\">20.02÷6.5</span>",
+      "options_html": [
+        "3.08",
+        "0.308",
+        "30.8",
+        "3.8"
+      ],
+      "answer_index": 0,
+      "explanation_html": "200.2÷65=3.08，可用 6.5×3.08=20.02 验算。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q012",
+      "ordinal": 12,
+      "label": "竖式计算 · 原卷第 21（3） 题",
+      "source_ref": "原卷第 21（3） 题",
+      "prompt_html": "计算：<span class=\"display math\">9.67÷0.9</span>",
+      "options_html": [
+        "10.7474…（74 循环）",
+        "10.7444…（4 循环）",
+        "10.7（有限小数）",
+        "10.4444…（4 循环）"
+      ],
+      "answer_index": 1,
+      "explanation_html": "9.67÷0.9=967÷90=10.7444…，循环节为 4。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q013",
+      "ordinal": 13,
+      "label": "递等式与巧算 · 原卷第 22（1） 题",
+      "source_ref": "原卷第 22（1） 题",
+      "prompt_html": "计算：<span class=\"display math\">7.25÷2.5＋（4.38－2.61）</span>",
+      "options_html": [
+        "4.67",
+        "1.77",
+        "2.9",
+        "4.77"
+      ],
+      "answer_index": 0,
+      "explanation_html": "7.25÷2.5=2.9，4.38－2.61=1.77，和为 4.67。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q014",
+      "ordinal": 14,
+      "label": "递等式与巧算 · 原卷第 22（2） 题",
+      "source_ref": "原卷第 22（2） 题",
+      "prompt_html": "计算：<span class=\"display math\">1.25×5.6÷0.7</span>",
+      "options_html": [
+        "1",
+        "10",
+        "7",
+        "12.5"
+      ],
+      "answer_index": 1,
+      "explanation_html": "5.6÷0.7=8，因此 1.25×8=10。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q015",
+      "ordinal": 15,
+      "label": "递等式与巧算 · 原卷第 22（3） 题",
+      "source_ref": "原卷第 22（3） 题",
+      "prompt_html": "计算：<span class=\"display math\">（172.5－72.5）×0.12÷0.01</span>",
+      "options_html": [
+        "12",
+        "120",
+        "12000",
+        "1200"
+      ],
+      "answer_index": 3,
+      "explanation_html": "括号得 100，再乘 0.12 得 12，除以 0.01 得 1200。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q016",
+      "ordinal": 16,
+      "label": "递等式与巧算 · 原卷第 22（4） 题",
+      "source_ref": "原卷第 22（4） 题",
+      "prompt_html": "计算：<span class=\"display math\">4.8×7.6＋3.4×4.8－4.8</span>",
+      "options_html": [
+        "52.8",
+        "43.2",
+        "48",
+        "4.8"
+      ],
+      "answer_index": 2,
+      "explanation_html": "提取 4.8：4.8×(7.6＋3.4－1)=48。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q017",
+      "ordinal": 17,
+      "label": "解方程 · 原卷第 23（1） 题",
+      "source_ref": "原卷第 23（1） 题",
+      "prompt_html": "求 x：<span class=\"display math\">2÷x＝5</span>",
+      "options_html": [
+        "10",
+        "0.25",
+        "2.5",
+        "0.4"
+      ],
+      "answer_index": 3,
+      "explanation_html": "2=5x，所以 x=2÷5=0.4。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q018",
+      "ordinal": 18,
+      "label": "解方程 · 原卷第 23（2） 题",
+      "source_ref": "原卷第 23（2） 题",
+      "prompt_html": "求 x：<span class=\"display math\">48x－70＝50</span>",
+      "options_html": [
+        "1.5",
+        "2.5",
+        "3.5",
+        "0.5"
+      ],
+      "answer_index": 1,
+      "explanation_html": "48x=120，x=120÷48=2.5。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q019",
+      "ordinal": 19,
+      "label": "解方程 · 原卷第 23（3） 题",
+      "source_ref": "原卷第 23（3） 题",
+      "prompt_html": "求 x：<span class=\"display math\">3（x＋3.5）＝13.5</span>",
+      "options_html": [
+        "1",
+        "8",
+        "3.5",
+        "4.5"
+      ],
+      "answer_index": 0,
+      "explanation_html": "x＋3.5=4.5，所以 x=1。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-02-q020",
+      "ordinal": 20,
+      "label": "解方程 · 原卷第 23（4） 题",
+      "source_ref": "原卷第 23（4） 题",
+      "prompt_html": "求 x：<span class=\"display math\">38x－（16＋13x）＝24</span>",
+      "options_html": [
+        "1.6",
+        "0.8",
+        "0.32",
+        "2.4"
+      ],
+      "answer_index": 0,
+      "explanation_html": "去括号得 25x－16=24，25x=40，x=1.6。"
+    }
+  ]
+}

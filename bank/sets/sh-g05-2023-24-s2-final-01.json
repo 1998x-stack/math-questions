@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "id": "sh-g05-2023-24-s2-final-01",
+  "version": 1,
+  "title": "数与代数 · 概念辨析",
+  "stage": "小学",
+  "grade": "五年级下",
+  "curriculum": "上海沪教版",
+  "topic": "数与代数",
+  "difficulty": "基础",
+  "description": "小数运算规律、正负数、字母表示数、循环小数与可能性",
+  "source_type": "adapted",
+  "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
+  "minutes": 15,
+  "count": 20,
+  "content_format": "legacy-rendered-html-v1",
+  "legacy": {
+    "path": "questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/01-number-algebra.html",
+    "storage_key": "shanghai-grade5-set1-v1"
+  },
+  "questions": [
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q001",
+      "ordinal": 1,
+      "label": "积的变化 · 原卷第 2 题",
+      "source_ref": "原卷第 2 题",
+      "prompt_html": "与 0.3×1.21 的积相等的式子是？",
+      "options_html": [
+        "3×1.21",
+        "0.03×0.121",
+        "12.1×0.03",
+        "30×0.121"
+      ],
+      "answer_index": 2,
+      "explanation_html": "一个因数缩小到原来的 1/10，另一个扩大到原来的 10 倍，积不变。两式均为 0.363。原卷参考答案 C 正确，但 B、C 的解析中算式写反，本页按实际算式核对。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q002",
+      "ordinal": 2,
+      "label": "取近似值 · 原卷第 4 题",
+      "source_ref": "原卷第 4 题",
+      "prompt_html": "一只桶可装 3 升油，用它装 40 升油，结果应采用哪种方法取近似值？",
+      "options_html": [
+        "四舍五入",
+        "进一法",
+        "去尾法",
+        "直接取商的小数部分"
+      ],
+      "answer_index": 1,
+      "explanation_html": "40÷3=13 余 1，余下的油也需要一个桶，因此要 14 只。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q003",
+      "ordinal": 3,
+      "label": "正负数 · 原卷第 5 题",
+      "source_ref": "原卷第 5 题",
+      "prompt_html": "下列关于 0 的叙述，正确的有几个？<br>① 0 是正数和负数的分界点。<br>② 0 比任何负数都大。<br>③ 0 只表示没有。<br>④ 0 常用来表示某种量的基准。",
+      "options_html": [
+        "1 个",
+        "2 个",
+        "3 个",
+        "4 个"
+      ],
+      "answer_index": 2,
+      "explanation_html": "①②④正确。0 也可以表示起点或基准，不只是没有。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q004",
+      "ordinal": 4,
+      "label": "字母表示数 · 原卷第 9（1） 题",
+      "source_ref": "原卷第 9（1） 题",
+      "prompt_html": "30 减去 m 的差是？",
+      "options_html": [
+        "30－m",
+        "m－30",
+        "30m",
+        "30＋m"
+      ],
+      "answer_index": 0,
+      "explanation_html": "“30 减去 m”表示以 30 为被减数。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q005",
+      "ordinal": 5,
+      "label": "字母表示数 · 原卷第 9（2） 题",
+      "source_ref": "原卷第 9（2） 题",
+      "prompt_html": "比 y 大 18 的数是？",
+      "options_html": [
+        "y＋18",
+        "18y",
+        "y－18",
+        "18－y"
+      ],
+      "answer_index": 0,
+      "explanation_html": "比 y 大 18，即在 y 的基础上加 18。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q006",
+      "ordinal": 6,
+      "label": "相邻整数 · 原卷第 9（3） 题",
+      "source_ref": "原卷第 9（3） 题",
+      "prompt_html": "与整数 a 相邻的两个整数是？",
+      "options_html": [
+        "a 和 a＋1",
+        "a－2 和 a＋2",
+        "a－1 和 a＋1",
+        "a－1 和 a"
+      ],
+      "answer_index": 2,
+      "explanation_html": "相邻整数的差为 1。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q007",
+      "ordinal": 7,
+      "label": "大小比较 · 原卷第 10（1） 题",
+      "source_ref": "原卷第 10（1） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">7.8×1.4　○　7.8×0.4</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 0,
+      "explanation_html": "同乘正数 7.8，1.4＞0.4。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q008",
+      "ordinal": 8,
+      "label": "大小比较 · 原卷第 10（2） 题",
+      "source_ref": "原卷第 10（2） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">5.6÷0.5　○　56÷5</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 2,
+      "explanation_html": "被除数和除数同时扩大 10 倍，商不变。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q009",
+      "ordinal": 9,
+      "label": "大小比较 · 原卷第 10（3） 题",
+      "source_ref": "原卷第 10（3） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">3.13÷9.1　○　3.13÷1.9</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 1,
+      "explanation_html": "被除数相同且为正，除数越大，商越小。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q010",
+      "ordinal": 10,
+      "label": "大小比较 · 原卷第 10（4） 题",
+      "source_ref": "原卷第 10（4） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">5.4　○　5.4×0.72</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 0,
+      "explanation_html": "0.72 小于 1，正数乘它会变小。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q011",
+      "ordinal": 11,
+      "label": "大小比较 · 原卷第 10（5） 题",
+      "source_ref": "原卷第 10（5） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">0.97×1.05　○　0.97÷1.05</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 0,
+      "explanation_html": "1.05 大于 1，左边大于 0.97，右边小于 0.97。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q012",
+      "ordinal": 12,
+      "label": "大小比较 · 原卷第 10（6） 题",
+      "source_ref": "原卷第 10（6） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">2.6÷3.01　○　2.6</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 1,
+      "explanation_html": "正数除以大于 1 的数，商小于原数。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q013",
+      "ordinal": 13,
+      "label": "大小比较 · 原卷第 10（7） 题",
+      "source_ref": "原卷第 10（7） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">9.9÷0.9　○　9.9×0.9</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 0,
+      "explanation_html": "0.9 小于 1，除以它变大，乘以它变小。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q014",
+      "ordinal": 14,
+      "label": "大小比较 · 原卷第 10（8） 题",
+      "source_ref": "原卷第 10（8） 题",
+      "prompt_html": "不计算，比较大小：<br><span class=\"display math\">3.6÷0.11　○　3.6÷1.1</span>",
+      "options_html": [
+        "＞",
+        "＜",
+        "＝",
+        "无法确定"
+      ],
+      "answer_index": 0,
+      "explanation_html": "被除数相同，0.11＜1.1，所以左边商更大。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q015",
+      "ordinal": 15,
+      "label": "体积估计 · 原卷第 13 题",
+      "source_ref": "原卷第 13 题",
+      "prompt_html": "一个橙子的体积约为 0.4 立方分米。下列判断最合理的是？",
+      "options_html": [
+        "错误，应为 400 立方米",
+        "错误，0.4 立方分米等于 40 立方厘米",
+        "错误，0.4 立方分米等于 4 立方厘米",
+        "正确，约 400 立方厘米"
+      ],
+      "answer_index": 3,
+      "explanation_html": "1 dm³=1000 cm³，0.4 dm³=400 cm³，符合生活中的合理估计。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q016",
+      "ordinal": 16,
+      "label": "相反意义的量 · 原卷第 14 题",
+      "source_ref": "原卷第 14 题",
+      "prompt_html": "小明向东走 100 米记为 −100 米，那么向南走 200 米应记为 ＋200 米。下列解释正确的是？",
+      "options_html": [
+        "正确，所有其他方向都用正数",
+        "错误，向南一定记作 −200 米",
+        "正确，距离更长就用正数",
+        "不一定，向东与向南不是相反方向"
+      ],
+      "answer_index": 3,
+      "explanation_html": "与东相反的方向是西。南北需要另设方向基准。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q017",
+      "ordinal": 17,
+      "label": "循环小数 · 原卷第 15 题",
+      "source_ref": "原卷第 15 题",
+      "prompt_html": "0.4898989（无省略号或循环点）属于哪一种小数？",
+      "options_html": [
+        "纯循环小数",
+        "混循环小数",
+        "有限小数",
+        "无限不循环小数"
+      ],
+      "answer_index": 2,
+      "explanation_html": "题中小数写到第七位结束，未表示无限重复，属于有限小数。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q018",
+      "ordinal": 18,
+      "label": "代数式 · 原卷第 17 题",
+      "source_ref": "原卷第 17 题",
+      "prompt_html": "钢笔单价 a 元，比铅笔单价贵 b 元。3 支铅笔的总价为？",
+      "options_html": [
+        "3(a＋b) 元",
+        "a－3b 元",
+        "3a－b 元",
+        "3(a－b) 元"
+      ],
+      "answer_index": 3,
+      "explanation_html": "铅笔单价是 a－b，3 支需要 3(a－b) 元。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q019",
+      "ordinal": 19,
+      "label": "除法余数 · 原卷第 18 题",
+      "source_ref": "原卷第 18 题",
+      "prompt_html": "0.25 除以 0.15，当商取到 1.6 时，余数是多少？",
+      "options_html": [
+        "0.015",
+        "0.1",
+        "0.001",
+        "0.01"
+      ],
+      "answer_index": 3,
+      "explanation_html": "余数=被除数－除数×商=0.25－0.15×1.6=0.01。"
+    },
+    {
+      "id": "sh-g05-2023-24-s2-final-01-q020",
+      "ordinal": 20,
+      "label": "可能性 · 原卷第 19 题",
+      "source_ref": "原卷第 19 题",
+      "prompt_html": "小乐乒乓球打得很好，他在学校男子单打比赛中获得第一名，这件事属于？",
+      "options_html": [
+        "一定发生",
+        "可能发生，但不一定发生",
+        "不可能发生",
+        "一定不会发生"
+      ],
+      "answer_index": 1,
+      "explanation_html": "比赛还有其他选手和临场因素，不能保证第一。"
+    }
+  ]
+}

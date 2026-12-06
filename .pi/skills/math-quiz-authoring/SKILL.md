@@ -31,7 +31,7 @@ python3 .pi/skills/math-quiz-authoring/scripts/build_quiz.py \
 
 对正式题集先在临时目录生成并检查，再复制到 catalog 计划路径。输入未确认发布权限时只能本地生成。若使用额外数学渲染或内嵌图形，保留离线能力及无执行型外部资源的契约。
 7. **Verify**：按 QA 清单分结构、数学、浏览器、发布四类验收。生成脚本的 PASS 只代表结构检查和渲染成功；不代表数学正确或浏览器通过。使用实际可用工具，不能运行则记录 NOT_RUN。
-8. **Publish**：授权明确且内容权利确认后，同步目录与首页、README；检查 diff、路径、版本和状态键；按用户指定分支提交并回读。如果仅要求本地文件，不推送。Pages 另行验证。
+8. **Publish**：授权明确且内容权利确认后，同步目录与首页、README；登记 data_path 后生成缺失结构化镜像，运行 `node scripts/question-bank.mjs --check` 和 `node --test scripts/question-bank.test.mjs`（详见 bank/README.md）；检查 diff、路径、版本和状态键；按用户指定分支提交并回读。如果仅要求本地文件，不推送。Pages 另行验证。
 9. **Reflect**：记录本次错误模式、解决方式与下次可执行门禁；只将通用经验沉淀进 references，避免将某道原题或私人数据写入 Skill。
 
 ## 完成交付

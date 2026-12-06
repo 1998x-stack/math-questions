@@ -88,11 +88,16 @@ math-questions/
 
 仓库内置 [math-quiz-authoring](.pi/skills/math-quiz-authoring/SKILL.md)：从源题提取、数学审校、分类、结构化输入到独立 HTML 渲染与发布检查。包含可复用模板、JSON Schema、原创输入样例及 Python 标准库生成脚本。新增试卷先遵循 AGENTS.md；既有成品无需迁移。生成脚本只执行结构校验及渲染，不等同数学审校或浏览器验收。
 
+## V1.1 · 结构化题库
+
+已将全部 75 道历史习题无损迁移为 [结构化 JSON 镜像](bank/README.md)，保留四份原 HTML、原题序、答案、公式及八张内嵌图。catalog.json 的 data_path 可用于机器检索；通过 `node scripts/question-bank.mjs --check` 校验镜像与 HTML 一致。当前仍以原 HTML 为运行时来源；下一阶段再进行数据驱动生成和 CI。
+
 ## 路线图
 
 - [x] 首批小学五年级专题与累乘符号专项
 - [x] 可扩展的目录、首页与机器可读目录
-- [ ] 独立题目级数据格式与自动生成器
+- [x] V1.1 历史题目级 JSON 镜像、无损迁移与结构校验
+- [ ] V1.2 统一数据驱动生成器与发布门禁
 - [ ] 自动内容校验与浏览器端回归 CI
 - [ ] 按年级、知识点、难度组合组卷
 - [ ] 初中、高中与数学竞赛专题

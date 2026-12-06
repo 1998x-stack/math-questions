@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "id": "topic-product-notation-01",
+  "version": 1,
+  "title": "累乘符号 · 专项练习",
+  "stage": "跨年级",
+  "grade": "拓展",
+  "curriculum": "不限",
+  "topic": "数列与符号",
+  "difficulty": "渐进",
+  "description": "累乘展开、奇偶数、上下限、等价变换",
+  "source_type": "original",
+  "source": "本次累乘符号教学扩展",
+  "minutes": 12,
+  "count": 15,
+  "content_format": "legacy-rendered-html-v1",
+  "legacy": {
+    "path": "questions/topics/sequences/product-notation/01-practice.html",
+    "storage_key": "product-quiz-v1"
+  },
+  "questions": [
+    {
+      "id": "topic-product-notation-01-q001",
+      "ordinal": 1,
+      "label": "基础 · 认识符号",
+      "source_ref": null,
+      "prompt_html": "下列哪个算式与 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> 相同？",
+      "options_html": [
+        "<span class=\"math\">1+2+3+4+5</span>",
+        "<span class=\"math\">1×2×3×4×5</span>",
+        "<span class=\"math\">1×5</span>",
+        "<span class=\"math\">5×5×5×5×5</span>"
+      ],
+      "answer_index": 1,
+      "explanation_html": "∏ 表示连乘，不是连加。将 n 依次取 1、2、3、4、5，全部相乘。"
+    },
+    {
+      "id": "topic-product-notation-01-q002",
+      "ordinal": 2,
+      "label": "基础 · 展开累乘",
+      "source_ref": null,
+      "prompt_html": "把 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>n</span></span> 展开，结果是？",
+      "options_html": [
+        "<span class=\"math\">1×2×3×4×5×6</span>",
+        "<span class=\"math\">3×6</span>",
+        "<span class=\"math\">3×4×5×6</span>",
+        "<span class=\"math\">4×5×6</span>"
+      ],
+      "answer_index": 2,
+      "explanation_html": "从 n=3 开始，到 n=6 结束，两端都包含。"
+    },
+    {
+      "id": "topic-product-notation-01-q003",
+      "ordinal": 3,
+      "label": "基础 · 通项规律",
+      "source_ref": null,
+      "prompt_html": "下列哪项等于 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">4</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n−1)</span></span>？",
+      "options_html": [
+        "<span class=\"math\">1×3×5×7</span>",
+        "<span class=\"math\">2×4×6×8</span>",
+        "<span class=\"math\">3×5×7×9</span>",
+        "<span class=\"math\">1×2×3×4</span>"
+      ],
+      "answer_index": 0,
+      "explanation_html": "2n−1 生成奇数。代入 n=1、2、3、4，得到 1、3、5、7。"
+    },
+    {
+      "id": "topic-product-notation-01-q004",
+      "ordinal": 4,
+      "label": "基础 · 偶数生成",
+      "source_ref": null,
+      "prompt_html": "怎样表示下面的乘积？<span class=\"display\"><span class=\"math\">2×4×6×8×10</span></span>",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=2</span></span><span>n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>2n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>2n</span></span>"
+      ],
+      "answer_index": 3,
+      "explanation_html": "偶数的通项是 2n。2=2×1，10=2×5，因此上下限为 1 和 5。"
+    },
+    {
+      "id": "topic-product-notation-01-q005",
+      "ordinal": 5,
+      "label": "基础 · 原题复现",
+      "source_ref": null,
+      "prompt_html": "用累乘符号表示：<span class=\"display\"><span class=\"math\">5×7×9×⋯×99</span></span>",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">99</span><span class=\"pi\">∏</span><span class=\"down\">n=5</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">50</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">50</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">99</span><span class=\"pi\">∏</span><span class=\"down\">n=5</span></span><span>n</span></span>"
+      ],
+      "answer_index": 2,
+      "explanation_html": "令 2n−1=5，得到 n=3；令 2n−1=99，得到 n=50。"
+    },
+    {
+      "id": "topic-product-notation-01-q006",
+      "ordinal": 6,
+      "label": "进阶 · 确定上下限",
+      "source_ref": null,
+      "prompt_html": "用累乘符号表示：<span class=\"display\"><span class=\"math\">7×9×11×⋯×19</span></span>",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=4</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">19</span><span class=\"pi\">∏</span><span class=\"down\">n=7</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">9</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">19</span><span class=\"pi\">∏</span><span class=\"down\">n=7</span></span><span>n</span></span>"
+      ],
+      "answer_index": 0,
+      "explanation_html": "首项 7 对应 n=4，末项 19 对应 n=10。"
+    },
+    {
+      "id": "topic-product-notation-01-q007",
+      "ordinal": 7,
+      "label": "进阶 · 计算项数",
+      "source_ref": null,
+      "prompt_html": "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">50</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>(2n−1)</span></span> 一共有多少个乘数？",
+      "options_html": [
+        "47 个",
+        "48 个",
+        "49 个",
+        "50 个"
+      ],
+      "answer_index": 1,
+      "explanation_html": "项数等于结束编号减去开始编号再加 1，即 50−3+1=48。"
+    },
+    {
+      "id": "topic-product-notation-01-q008",
+      "ordinal": 8,
+      "label": "进阶 · 平方数",
+      "source_ref": null,
+      "prompt_html": "怎样表示下面的乘积？<span class=\"display\"><span class=\"math\">3²×4²×5²×⋯×10²</span></span>",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n²</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>2n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">10</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>n²</span></span>"
+      ],
+      "answer_index": 3,
+      "explanation_html": "实际参与乘法的每一项是 n²，编号从 3 到 10。"
+    },
+    {
+      "id": "topic-product-notation-01-q009",
+      "ordinal": 9,
+      "label": "进阶 · 平移通项",
+      "source_ref": null,
+      "prompt_html": "下列哪个算式与 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(n+3)</span></span> 相同？",
+      "options_html": [
+        "<span class=\"math\">3×4×5×6×7</span>",
+        "<span class=\"math\">4×5×6×7×8</span>",
+        "<span class=\"math\">1×2×3×4×5</span>",
+        "<span class=\"math\">4×5×6×7</span>"
+      ],
+      "answer_index": 1,
+      "explanation_html": "n 从 1 到 5，n+3 从 4 到 8，共 5 项。"
+    },
+    {
+      "id": "topic-product-notation-01-q010",
+      "ordinal": 10,
+      "label": "进阶 · 等差数列",
+      "source_ref": null,
+      "prompt_html": "用累乘符号表示：<span class=\"display\"><span class=\"math\">4×7×10×13×16</span></span>",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(3n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>3n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(3n+1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(n+3)</span></span>"
+      ],
+      "answer_index": 2,
+      "explanation_html": "每次增加 3，且 n=1 时得到 4，所以通项为 3n+1，编号到 5。"
+    },
+    {
+      "id": "topic-product-notation-01-q011",
+      "ordinal": 11,
+      "label": "挑战 · 等价表达",
+      "source_ref": null,
+      "prompt_html": "下列哪项与 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">7</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>(2n−1)</span></span> 相等？",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n+3)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n+1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n−1)</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n+5)</span></span>"
+      ],
+      "answer_index": 0,
+      "explanation_html": "原式展开为 5×7×9×11×13。将编号改为从 1 开始，通项变成 2n+3。"
+    },
+    {
+      "id": "topic-product-notation-01-q012",
+      "ordinal": 12,
+      "label": "挑战 · 直接计算",
+      "source_ref": null,
+      "prompt_html": "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(2n+1)</span></span> 的值是多少？",
+      "options_html": [
+        "15",
+        "24",
+        "48",
+        "105"
+      ],
+      "answer_index": 3,
+      "explanation_html": "代入 n=1、2、3 得到 3×5×7=105。"
+    },
+    {
+      "id": "topic-product-notation-01-q013",
+      "ordinal": 13,
+      "label": "挑战 · 拆分乘积",
+      "source_ref": null,
+      "prompt_html": "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> 等于下面哪个表达式？",
+      "options_html": [
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> + <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=4</span></span><span>n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> × <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=4</span></span><span>n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> × <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=3</span></span><span>n</span></span>",
+        "<span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> × <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">6</span><span class=\"pi\">∏</span><span class=\"down\">n=5</span></span><span>n</span></span>"
+      ],
+      "answer_index": 1,
+      "explanation_html": "连乘可以在任意相邻编号之间拆开，但不能漏项或重复乘某一项。"
+    },
+    {
+      "id": "topic-product-notation-01-q014",
+      "ordinal": 14,
+      "label": "挑战 · 约去公共因子",
+      "source_ref": null,
+      "prompt_html": "下面这个商的值是多少？<span class=\"display\"><span class=\"math prod\"><span class=\"limits\"><span class=\"up\">5</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span> ÷ <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">3</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>n</span></span></span>",
+      "options_html": [
+        "<span class=\"math\">2</span>",
+        "<span class=\"math\">9</span>",
+        "<span class=\"math\">20</span>",
+        "<span class=\"math\">60</span>"
+      ],
+      "answer_index": 2,
+      "explanation_html": "分子为 1×2×3×4×5，分母为 1×2×3，约去公共因子后得到 4×5=20。"
+    },
+    {
+      "id": "topic-product-notation-01-q015",
+      "ordinal": 15,
+      "label": "挑战 · 综合应用",
+      "source_ref": null,
+      "prompt_html": "如果 <span class=\"math prod\"><span class=\"limits\"><span class=\"up\">4</span><span class=\"pi\">∏</span><span class=\"down\">n=1</span></span><span>(kn)</span></span> = 384，其中 k 为正整数，那么 k 等于多少？",
+      "options_html": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation_html": "原式=k×2k×3k×4k=24k⁴。于是 k⁴=16，因为 k 是正整数，所以 k=2。"
+    }
+  ]
+}

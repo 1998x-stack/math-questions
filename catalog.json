@@ -15,7 +15,8 @@
       "description": "小数运算规律、正负数、字母表示数、循环小数与可能性",
       "source_type": "adapted",
       "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
-      "version": 1
+      "version": 1,
+      "data_path": "bank/sets/sh-g05-2023-24-s2-final-01.json"
     },
     {
       "id": "sh-g05-2023-24-s2-final-02",
@@ -31,7 +32,8 @@
       "description": "口算、竖式、混合运算、巧算、解方程",
       "source_type": "adapted",
       "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
-      "version": 1
+      "version": 1,
+      "data_path": "bank/sets/sh-g05-2023-24-s2-final-02.json"
     },
     {
       "id": "sh-g05-2023-24-s2-final-03",
@@ -47,7 +49,8 @@
       "description": "面积、体积、排水法、包装、平均数、计费",
       "source_type": "adapted",
       "source": "用户提供的 2023-2024 学年五年级下学期小升初数学期末预测卷（沪教版），学科网标注",
-      "version": 1
+      "version": 1,
+      "data_path": "bank/sets/sh-g05-2023-24-s2-final-03.json"
     },
     {
       "id": "topic-product-notation-01",
@@ -63,7 +66,8 @@
       "description": "累乘展开、奇偶数、上下限、等价变换",
       "source_type": "original",
       "source": "本次累乘符号教学扩展",
-      "version": 1
+      "version": 1,
+      "data_path": "bank/sets/topic-product-notation-01.json"
     }
   ]
 }
