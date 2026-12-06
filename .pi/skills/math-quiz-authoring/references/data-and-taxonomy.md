@@ -1,0 +1,14 @@
+# Data & taxonomy
+
+## 套卷输入（Skill v1）
+assets/set.schema.json 描述生产输入，并非已经迁移全库。set: id, title, description, stage, grade, curriculum, difficulty, topic, minutes, version, source_type, source, questions. questions: id, tag, prompt, options (4 strings), answer (0-based), explanation, source_ref; optional diagram {alt,data_uri} (PNG).
+id 使用稳定 ASCII kebab-case；question ID 在套内唯一，建议带套卷 ID 前缀；source_ref 例如“原卷第 10 题（3），PDF 第 1 页”或“原创 Q01”。count 由 questions 长度确定。不要用 HTML 作为输入文本；公式使用 × ÷ ² ³ 等 Unicode，复杂公式另行审核。
+tag 是课堂展示知识点；source_ref 在题干标签显示，不能包含答案。diagram 需有替代文本、来源和授权，编码前核对图片内容。选项图如需使用须扩展模板并验证，不把图片 URL 填进普通选项文本。
+
+## 目录策略
+按根 AGENTS 的学段路径或 topics 路径分类。跨年级内容不强制放入某年级。教材、学年、学期不明确时不要捏造，可用 general/undated 等明确的未知分类，并在 catalog 描述。竞赛按实际学段或跨年级专题组织。
+套卷内先基础认知、运算、条件转化、综合，再按目标调整。没有用户指定时小套卷建议 10–20 题，计时按题型估算（概念 30–60 秒、计算 1–2 分钟、应用 2–3 分钟），不是固定标准。
+
+## catalog.json
+schema_version=1，sets 列表；字段沿用现有格式。新增题集从生产 JSON 导出对应元数据，count 用实际题数，path 用真实仓库相对路径。保持唯一 id/path、版本一致；更新首页搜索范围/统计及 README 链接与徽章。
+版本变更：答案、顺序、题量、时长变更必须提升 version，防止历史状态误映射。单纯文字样式修正可保持版本。现有页面不自动迁移。

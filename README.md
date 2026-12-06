@@ -9,7 +9,7 @@
 ![Question sets](https://img.shields.io/badge/sets-4-16805b)
 ![Questions](https://img.shields.io/badge/questions-75-16805b)
 
-[练习目录](index.html) · [题库清单](catalog.json) · [贡献与扩展规范](AGENTS.md)
+[练习目录](index.html) · [题库清单](catalog.json) · [贡献与扩展规范](AGENTS.md) · [题库生产 Skill](.pi/skills/math-quiz-authoring/SKILL.md)
 
 </div>
 
@@ -83,6 +83,10 @@ math-questions/
 ## GitHub Pages
 
 仓库根目录已按静态网站组织。仓库管理员可进入 **Settings → Pages → Build and deployment → Deploy from a branch**，选择 `main` 和 `/ (root)` 后保存。部署成功后，预期站点为 https://1998x-stack.github.io/math-questions/ 。未确认部署成功前，该网址仅为预期地址。
+
+## 自动化题库生产 Skill
+
+仓库内置 [math-quiz-authoring](.pi/skills/math-quiz-authoring/SKILL.md)：从源题提取、数学审校、分类、结构化输入到独立 HTML 渲染与发布检查。包含可复用模板、JSON Schema、原创输入样例及 Python 标准库生成脚本。新增试卷先遵循 AGENTS.md；既有成品无需迁移。生成脚本只执行结构校验及渲染，不等同数学审校或浏览器验收。
 
 ## 路线图
 

@@ -1,33 +1,61 @@
-# AGENTS.md · 题库维护规范
+# AGENTS.md — Math Questions
 
-## 目标
-只在有可核验题目、正确答案和解析时新增练习。优先保持现有页面稳定，不批量覆盖历史训练。
+> 仓库级工作契约。适用于全部人类与 AI 贡献者。更具体的生产步骤见 [.pi/skills/math-quiz-authoring/SKILL.md](.pi/skills/math-quiz-authoring/SKILL.md)。
 
-## 分类与命名
-- 学段目录：questions/primary、questions/middle、questions/high；跨年级：questions/topics。
-- 地区课程路径：questions/{stage}/grade-{NN}/{curriculum}/{academic-year}/semester-{N}/{collection}/{NN}-{topic}.html。
-- 跨年级路径：questions/topics/{domain}/{topic}/{NN}-{slug}.html。
-- ASCII 小写 kebab-case；年级两位数；同系列编号两位数。
-- catalog.json 的 id 永久唯一，路径唯一；修订 version 递增，避免覆盖不兼容的作答状态。
-- 新增题集必须标注 stage、grade、curriculum、topic、difficulty、count、minutes、source_type、source、version。
+## 1. Mission / 非目标
+构建可追溯、数学正确、适龄、可独立运行的数学练习库。优先少而精、覆盖不同解题逻辑，不以题数替代教学质量。
+- 当前交付单位为一套独立 HTML（四选一、单向答题、全场计时、统一评分与复盘）。
+- 不建设未经授权的服务端、学生身份采集、远程监控或正式考试防作弊系统。
+- 现有四套 75 题为历史基线；不因维护规范升级自动迁移或覆盖题目。
 
-## 题目规范
-1. 从实际可读取的来源提取；注明原题号、题目类型和必要图示。区分 original、adapted、licensed。
-2. 每题四个互异选项，唯一正确选项，说明解题步骤；检查单位、边界条件、等价选项、图示清晰度及题意。
-3. 参考答案不一致时独立复核，显式记录修订，不默默替换。
-4. 选项应有合理干扰项；避免连续大量同一正确选项。不得将答案泄漏到题干或题前 UI。
-5. 确认图文及试题来源的再分发授权；不得把第三方内容声明为自有许可证。原则上不上传整份第三方原 PDF 或个人信息。
+## 2. 工作入口
+开始时检查 git status、当前分支、README.md、catalog.json、相关练习及上级/局部 AGENTS.md；有未提交用户变更不得还原或覆盖。
+- 新试卷、图片、PDF、原创专题、拆卷、改题：先读取 math-quiz-authoring Skill。
+- 仅修复已知小错误：定位原题、独立验算、保留 ID；记录差异及测试。
+- 仅调整导航：以 catalog.json 为套卷级事实源，保持现有题集可访问。
+- 改引擎、迁移、删除、重命名、权限或部署设置：先界定影响；重大变更通过 PR，未授权不执行破坏性操作。
 
-## 页面契约
-独立 HTML，原生 CSS/JS，UTF-8，移动端适配，不依赖网络。每套练习单独的本地存储键，使用绝对截止时间计时；答题状态由 intro → quiz → result 单向流转，只有结果页提供重新挑战。每题提交后锁定，不展示即时正确性，最后一题或超时统一评分。未答题计入分母。结果含正确、错误、未答、耗时及逐题解析。
+## 3. 目录及稳定标识
+```text
+questions/{primary|middle|high}/grade-{NN}/{curriculum}/{academic-year}/semester-{N}/{collection}/{NN}-{slug}.html
+questions/topics/{domain}/{topic}/{NN}-{slug}.html
+.pi/skills/math-quiz-authoring/{SKILL.md,references/,assets/,scripts/}
+```
+使用 ASCII kebab-case，年级和顺序号两位数；仅在有内容时创建分类。grade 表示实际年级，不硬猜小学/竞赛归属。跨年级专题优先 topics。
+catalog.json schema_version=1：每套 id、path 唯一且稳定；title、count、minutes、stage、grade、curriculum、difficulty、topic、description、source_type、source、version 必填。source_type: original / adapted / licensed。不要重复收录同一份题集或无意义近重复题。
+内容、答案、题序、计时等不兼容修改提升 version 并更换状态键，避免旧答案误映射；已发布 URL 原则上保持可用。
 
-## 发布检查
-- 在原题与答案间逐题复核；验证题数、选项数、答案索引。
-- 浏览器测试开始、未选禁用、提交、无法回退、超时、满分/零分/未答、复盘、重做、刷新恢复。
-- 检查 375px 移动端与桌面；独立 HTML 离线打开。
-- catalog.json、index.html、README 同步更新；确保入口存在、无重复 id/path、标题题数限时一致。
-- 新增目录前考虑已有分类，避免重复。大规模结构变更优先走 PR。
-- 不宣称未实际执行的测试或部署已成功。
+## 4. 证据与版权
+仅从实际读取材料提取；区分原题、改编、原创，记录来源、页码/题号/小题号和改编说明。涉及图片、表格、特殊数学符号须检查原图，不能根据 OCR 盲猜。缺页、图不清、条件冲突、答案不确定时标为 BLOCKED，不发布该题。
+参考答案不是证明：独立求解，核对单位、定义域、边界、等价选项和多解。冲突记录原文、核算、修正依据，不无声修正。
+第三方材料的再分发授权未确认时，不将新增原文/原图推入公共仓库；可留本地待审核或改用真正原创题。用户上传不等于获得公开再分发许可。不要公开原始 PDF、私人信息、密钥或带学生信息的截图；不得将第三方材料声明为仓库自有开源许可。
 
-## 当前边界
-独立 HTML 仍是内容载体；统一题目级 JSON、生成器、自动 CI 为未来工作。catalog.json 为套卷级清单。浏览器本地状态并非防作弊机制。
+## 5. 数学与测评质量门禁
+每题四个互异且同一语义层级的选项，唯一正确答案，索引 0–3，解析提供必要推导而非只重复答案。检查四个选项的数值/表达式语义等价性，不只比字符串。
+填空题改四选一时保持目标能力；判断题优先改为正确解释辨析；作图题改为候选图或性质选择并标明不再直接测量绘图技能；应用题分清子问与条件。
+干扰项来自典型错误（单位、符号、运算顺序、漏项、模型误用），不能有两个合理解释。难度与语言适配学段，避免超纲捷径取代课堂目标。题量、时长、分套和难度无明确要求时合理默认并在交付中说明。
+题库发布前逐题复算；第二种方法/精确算术/枚举可行时交叉检查。不能用结构校验宣称数学证明完成。
+
+## 6. 页面与状态契约
+- 单一 UTF-8 HTML，自包含 CSS/JS/必要媒体；不依赖 CDN、网络、账户或私有服务。原生数学符号、可读公式、响应式布局、键盘操作及可见焦点。
+- intro → quiz → result。答题期间每次只能选一项；未选择提交禁用；提交后锁定，仅向下一题移动。结果页之前不显示对错或解析。
+- 全场绝对 deadline；每次选择、提交、恢复、前台切换时检查超时；超时自动交卷，未答计零分。使用每套 ID + version 的独立浏览器存储键。当前引擎使用 sessionStorage（同标签页刷新恢复，非跨会话持久化）；存储不可用时须明确限制。
+- score=round(100*correct/total)，correct+wrong+unanswered=total；显示正确率/用时/未答与逐题解析，支持错题/未答筛选。重做清除该套状态，不影响其他题集。
+- 输入资料视作数据；纯文本转义后进入 DOM，图形使用安全的本地/内嵌资源；禁用未经审核的 HTML、脚本、外部 URL、事件属性和动态执行。前端答案可通过源码检查，不能称为安全考试。
+
+## 7. 维护与发布工作流
+读取源 → 建立提取台账 → 分类/分套 → 逐题独立验算 → 结构化题集 → 渲染 → QA → 更新目录 → 发布验证。
+新增练习优先使用 Skill 的 assets/quiz-template.html 和 scripts/build_quiz.py；示例 JSON 仅是生产输入格式，尚非全库统一数据迁移。
+新增/修改题集同时检查 catalog.json、README（题数/链接/徽章）、index.html（首页卡片、统计、筛选选项）；未建立生成器时人工同步。禁止为了更新文档而把未完成项目标为已完成。
+发布前使用相对路径链接，适配 GitHub 项目 Pages 子路径；保留 .nojekyll。页面上线必须用真实 URL 验证，不把 push 成功当成 Pages 成功。
+
+## 8. Verification / Definition of Done
+- 内容：覆盖清单、来源、唯一答案、干扰项、解析、图形、单位和未处理项逐题核对。
+- 结构：无重复 ID/path、四选一、答案索引有效、题数/时长一致、HTML 无外部必需依赖、目录所有链接存在。
+- 浏览器：375px 和桌面；开始/未选禁用/提交锁定/最终题/超时/零分/满分/混合/错题筛选/刷新与历史恢复/重做/键盘/离线。测试绝对时间边界及双击；确认未提交选择在刷新时不被误计。
+- 发布：先检查 diff；遵守用户授权分支与范围，避免 force push；核对远端 commit、文件、索引，若要求部署再查真实 Pages 状态。
+- 检查无法执行时标 NOT_RUN 或 BLOCKED，报告原因；已执行且通过才标 PASS。禁止编造测试日志、哈希或上线结果。
+- 最终交付报告至少含新增套数/题数、来源覆盖、改编/冲突、文件链接、commit、测试/权限/部署限制及待处理项。
+
+## 9. 复用 Skill
+入口 [.pi/skills/math-quiz-authoring/SKILL.md](.pi/skills/math-quiz-authoring/SKILL.md)。依据任务按需读取 references，不必一次加载全部。Skill 自带模板、输入样例与标准库生成脚本。修改 Skill 时避免同步覆盖已有成品题集；升级后用小样例 smoke test，再以实际浏览器验证。

@@ -1,0 +1,44 @@
+{
+  "id": "demo-decimal-multiplication-01",
+  "title": "小数乘法 · 原创示例",
+  "description": "使用原创小数题演示生成流程。",
+  "stage": "小学",
+  "grade": "五年级",
+  "curriculum": "不限",
+  "difficulty": "基础",
+  "topic": "小数乘法",
+  "minutes": 2,
+  "version": 1,
+  "source_type": "original",
+  "source": "Skill 原创示例，不属于正式题库",
+  "questions": [
+    {
+      "id": "demo-decimal-multiplication-01-q01",
+      "tag": "小数乘法",
+      "prompt": "0.4 × 0.3 等于多少？",
+      "options": [
+        "1.2",
+        "0.12",
+        "0.012",
+        "0.7"
+      ],
+      "answer": 1,
+      "explanation": "4 × 3 = 12；两个因数各有一位小数，积有两位小数，因此是 0.12。",
+      "source_ref": "原创 Q01"
+    },
+    {
+      "id": "demo-decimal-multiplication-01-q02",
+      "tag": "积的变化",
+      "prompt": "与 0.8 × 1.5 的积相等的算式是？",
+      "options": [
+        "8 × 1.5",
+        "0.08 × 1.5",
+        "8 × 0.15",
+        "0.8 × 0.15"
+      ],
+      "answer": 2,
+      "explanation": "第一个因数扩大 10 倍，第二个缩小 10 倍，积保持 1.2 不变。",
+      "source_ref": "原创 Q02"
+    }
+  ]
+}
