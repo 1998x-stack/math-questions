@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Math Questions structured bank v1.1",
+  "title": "Math Questions structured bank v1.3",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -116,7 +116,9 @@
           "prompt_html",
           "options_html",
           "answer_index",
-          "explanation_html"
+          "explanation_html",
+          "difficulty",
+          "tags"
         ],
         "properties": {
           "id": {
@@ -159,6 +161,25 @@
           "explanation_html": {
             "type": "string",
             "minLength": 1
+          },
+          "difficulty": {
+            "enum": [
+              "基础",
+              "进阶",
+              "挑战",
+              "待标注"
+            ]
+          },
+          "tags": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
           }
         }
       }

@@ -2,6 +2,7 @@
 import {readFileSync,writeFileSync,mkdirSync,existsSync,readdirSync,rmSync,renameSync} from 'node:fs';
 import {resolve,dirname,relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {explorer} from './explorer-lib.mjs';
 import {validate,quiz,index,readme,check} from './build-site-lib.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>readFileSync(resolve(root,p),'utf8');
@@ -12,7 +13,7 @@ check(Array.isArray(c.sets)&&c.sets.every(e=>typeof e.id==='string'&&/^[a-z0-9]+
 const b=c.sets.map(e=>JSON.parse(read(e.data_path))),result=validate(c,b);
 const tpl=read('.pi/skills/math-quiz-authoring/assets/quiz-template.html'),idx=read('templates/index.html');
 const outputs=new Map(c.sets.map((e,i)=>[e.path,quiz(b[i],tpl)]));
-outputs.set('index.html',index(c,idx));outputs.set('README.md',readme(c,read('README.md')));
+outputs.set('index.html',index(c,idx));outputs.set('explorer.html',explorer(b,read('templates/explorer.html'),tpl));outputs.set('README.md',readme(c,read('README.md')));
 function walk(dir){if(!existsSync(resolve(root,dir)))return [];return readdirSync(resolve(root,dir),{withFileTypes:true}).flatMap(x=>{const p=dir+'/'+x.name;return x.isDirectory()?walk(p):[p]})}
 for(const p of walk('questions').filter(x=>x.endsWith('.html')))check(outputs.has(p),'Unregistered HTML '+p);
 for(const p of walk('bank/sets').filter(x=>x.endsWith('.json')))check(c.sets.some(e=>e.data_path===p),'Unregistered bank '+p);

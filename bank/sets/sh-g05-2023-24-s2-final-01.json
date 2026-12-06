@@ -32,7 +32,12 @@
         "30×0.121"
       ],
       "answer_index": 2,
-      "explanation_html": "一个因数缩小到原来的 1/10，另一个扩大到原来的 10 倍，积不变。两式均为 0.363。原卷参考答案 C 正确，但 B、C 的解析中算式写反，本页按实际算式核对。"
+      "explanation_html": "一个因数缩小到原来的 1/10，另一个扩大到原来的 10 倍，积不变。两式均为 0.363。原卷参考答案 C 正确，但 B、C 的解析中算式写反，本页按实际算式核对。",
+      "difficulty": "基础",
+      "tags": [
+        "小数乘法",
+        "积的变化"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q002",
@@ -47,7 +52,12 @@
         "直接取商的小数部分"
       ],
       "answer_index": 1,
-      "explanation_html": "40÷3=13 余 1，余下的油也需要一个桶，因此要 14 只。"
+      "explanation_html": "40÷3=13 余 1，余下的油也需要一个桶，因此要 14 只。",
+      "difficulty": "基础",
+      "tags": [
+        "近似值",
+        "进一法"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q003",
@@ -62,7 +72,12 @@
         "4 个"
       ],
       "answer_index": 2,
-      "explanation_html": "①②④正确。0 也可以表示起点或基准，不只是没有。"
+      "explanation_html": "①②④正确。0 也可以表示起点或基准，不只是没有。",
+      "difficulty": "基础",
+      "tags": [
+        "正负数",
+        "零的意义"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q004",
@@ -77,7 +92,11 @@
         "30＋m"
       ],
       "answer_index": 0,
-      "explanation_html": "“30 减去 m”表示以 30 为被减数。"
+      "explanation_html": "“30 减去 m”表示以 30 为被减数。",
+      "difficulty": "基础",
+      "tags": [
+        "字母表示数"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q005",
@@ -92,7 +111,11 @@
         "18－y"
       ],
       "answer_index": 0,
-      "explanation_html": "比 y 大 18，即在 y 的基础上加 18。"
+      "explanation_html": "比 y 大 18，即在 y 的基础上加 18。",
+      "difficulty": "基础",
+      "tags": [
+        "字母表示数"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q006",
@@ -107,7 +130,12 @@
         "a－1 和 a"
       ],
       "answer_index": 2,
-      "explanation_html": "相邻整数的差为 1。"
+      "explanation_html": "相邻整数的差为 1。",
+      "difficulty": "基础",
+      "tags": [
+        "整数",
+        "字母表示数"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q007",
@@ -122,7 +150,12 @@
         "无法确定"
       ],
       "answer_index": 0,
-      "explanation_html": "同乘正数 7.8，1.4＞0.4。"
+      "explanation_html": "同乘正数 7.8，1.4＞0.4。",
+      "difficulty": "基础",
+      "tags": [
+        "小数乘法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q008",
@@ -137,7 +170,13 @@
         "无法确定"
       ],
       "answer_index": 2,
-      "explanation_html": "被除数和除数同时扩大 10 倍，商不变。"
+      "explanation_html": "被除数和除数同时扩大 10 倍，商不变。",
+      "difficulty": "基础",
+      "tags": [
+        "小数除法",
+        "商不变规律",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q009",
@@ -152,7 +191,12 @@
         "无法确定"
       ],
       "answer_index": 1,
-      "explanation_html": "被除数相同且为正，除数越大，商越小。"
+      "explanation_html": "被除数相同且为正，除数越大，商越小。",
+      "difficulty": "基础",
+      "tags": [
+        "小数除法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q010",
@@ -167,7 +211,12 @@
         "无法确定"
       ],
       "answer_index": 0,
-      "explanation_html": "0.72 小于 1，正数乘它会变小。"
+      "explanation_html": "0.72 小于 1，正数乘它会变小。",
+      "difficulty": "基础",
+      "tags": [
+        "小数乘法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q011",
@@ -182,7 +231,13 @@
         "无法确定"
       ],
       "answer_index": 0,
-      "explanation_html": "1.05 大于 1，左边大于 0.97，右边小于 0.97。"
+      "explanation_html": "1.05 大于 1，左边大于 0.97，右边小于 0.97。",
+      "difficulty": "进阶",
+      "tags": [
+        "小数乘法",
+        "小数除法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q012",
@@ -197,7 +252,12 @@
         "无法确定"
       ],
       "answer_index": 1,
-      "explanation_html": "正数除以大于 1 的数，商小于原数。"
+      "explanation_html": "正数除以大于 1 的数，商小于原数。",
+      "difficulty": "基础",
+      "tags": [
+        "小数除法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q013",
@@ -212,7 +272,13 @@
         "无法确定"
       ],
       "answer_index": 0,
-      "explanation_html": "0.9 小于 1，除以它变大，乘以它变小。"
+      "explanation_html": "0.9 小于 1，除以它变大，乘以它变小。",
+      "difficulty": "进阶",
+      "tags": [
+        "小数乘法",
+        "小数除法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q014",
@@ -227,7 +293,12 @@
         "无法确定"
       ],
       "answer_index": 0,
-      "explanation_html": "被除数相同，0.11＜1.1，所以左边商更大。"
+      "explanation_html": "被除数相同，0.11＜1.1，所以左边商更大。",
+      "difficulty": "基础",
+      "tags": [
+        "小数除法",
+        "大小比较"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q015",
@@ -242,7 +313,12 @@
         "正确，约 400 立方厘米"
       ],
       "answer_index": 3,
-      "explanation_html": "1 dm³=1000 cm³，0.4 dm³=400 cm³，符合生活中的合理估计。"
+      "explanation_html": "1 dm³=1000 cm³，0.4 dm³=400 cm³，符合生活中的合理估计。",
+      "difficulty": "基础",
+      "tags": [
+        "体积单位",
+        "估测"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q016",
@@ -257,7 +333,12 @@
         "不一定，向东与向南不是相反方向"
       ],
       "answer_index": 3,
-      "explanation_html": "与东相反的方向是西。南北需要另设方向基准。"
+      "explanation_html": "与东相反的方向是西。南北需要另设方向基准。",
+      "difficulty": "基础",
+      "tags": [
+        "正负数",
+        "方向与基准"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q017",
@@ -272,7 +353,11 @@
         "无限不循环小数"
       ],
       "answer_index": 2,
-      "explanation_html": "题中小数写到第七位结束，未表示无限重复，属于有限小数。"
+      "explanation_html": "题中小数写到第七位结束，未表示无限重复，属于有限小数。",
+      "difficulty": "基础",
+      "tags": [
+        "循环小数"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q018",
@@ -287,7 +372,12 @@
         "3(a－b) 元"
       ],
       "answer_index": 3,
-      "explanation_html": "铅笔单价是 a－b，3 支需要 3(a－b) 元。"
+      "explanation_html": "铅笔单价是 a－b，3 支需要 3(a－b) 元。",
+      "difficulty": "进阶",
+      "tags": [
+        "字母表示数",
+        "数量关系"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q019",
@@ -302,7 +392,12 @@
         "0.01"
       ],
       "answer_index": 3,
-      "explanation_html": "余数=被除数－除数×商=0.25－0.15×1.6=0.01。"
+      "explanation_html": "余数=被除数－除数×商=0.25－0.15×1.6=0.01。",
+      "difficulty": "进阶",
+      "tags": [
+        "小数除法",
+        "余数"
+      ]
     },
     {
       "id": "sh-g05-2023-24-s2-final-01-q020",
@@ -317,7 +412,11 @@
         "一定不会发生"
       ],
       "answer_index": 1,
-      "explanation_html": "比赛还有其他选手和临场因素，不能保证第一。"
+      "explanation_html": "比赛还有其他选手和临场因素，不能保证第一。",
+      "difficulty": "基础",
+      "tags": [
+        "可能性"
+      ]
     }
   ]
 }

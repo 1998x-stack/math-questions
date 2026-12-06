@@ -1,3 +1,5 @@
+import {questionMeta,duplicateAudit,flatten} from './explorer-lib.mjs';
+
 function check(ok,msg){if(!ok)throw Error(msg)}
 
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}
@@ -36,7 +38,7 @@ function validate(c,banks){
     check(Array.isArray(b.questions)&&b.questions.length===e.count,"Wrong question count");
     const prompts=new Set();
     for(let j=0;j<b.questions.length;j++){
-      const q=b.questions[j];str(q.id,"question id");check(q.id.startsWith(e.id+"-q")&&/^[a-z0-9-]+$/.test(q.id)&&!ids.has(q.id)&&q.ordinal===j+1,"Invalid/duplicate question id or order");ids.add(q.id);
+      const q=b.questions[j];questionMeta(q);str(q.id,"question id");check(q.id.startsWith(e.id+"-q")&&/^[a-z0-9-]+$/.test(q.id)&&!ids.has(q.id)&&q.ordinal===j+1,"Invalid/duplicate question id or order");ids.add(q.id);
       str(q.label,"label");check(!/[<>&]/.test(q.label),"Unsafe label");check(q.source_ref===null||(typeof q.source_ref==="string"&&q.source_ref.trim()),"Invalid provenance");
       check(Array.isArray(q.options_html)&&q.options_html.length===4&&Number.isInteger(q.answer_index)&&q.answer_index>=0&&q.answer_index<4,"Invalid four-option answer");
       const normalized=x=>x.normalize("NFKC").replace(/\s+/g," ").trim();
@@ -44,7 +46,8 @@ function validate(c,banks){
       check(new Set(q.options_html.map(normalized)).size===4,"Duplicate options");const p=normalized(q.prompt_html);check(!prompts.has(p),"Duplicate question in set");prompts.add(p);count++;
     }
   }
-  return {sets:sets.size,questions:count,images};
+  const duplicatePairs=duplicateAudit(flatten(banks));
+  return {sets:sets.size,questions:count,images,duplicatePairs:duplicatePairs.length};
 }
 
 function quiz(b,tpl){
