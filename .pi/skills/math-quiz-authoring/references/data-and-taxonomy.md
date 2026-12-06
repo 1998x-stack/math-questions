@@ -15,3 +15,7 @@ schema_version=1，sets 列表；字段沿用现有格式。新增题集从生�
 
 ## V1.1 结构化历史镜像
 套卷 catalog 新增 data_path，指向 bank/sets/{id}.json。该镜像与纯文本生产输入不同，保留精确历史渲染片段（包括公式、图示）。使用仓库脚本生成缺失镜像、校验全部镜像与已发布 HTML 的逐题一致性；原 HTML 仍是运行时来源。详见 bank/README.md。不要手工改镜像而不校验。
+
+
+## V1.2 优先契约
+V1.1 仅为历史迁移说明。catalog + bank 是发布源；新增经审核题目使用 add-set.mjs 导入，build-site.mjs 生成全部页面、筛选项及 README。稳定 ID 不因排序调整而重建；变更答案/题序/时长更新版本和 storage_key。详见 bank/README.md。

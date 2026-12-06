@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {fragment,validate,quiz,index,readme} from './build-site-lib.mjs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'),c=JSON.parse(read('catalog.json')),b=c.sets.map(e=>JSON.parse(read(e.data_path)));
+test('all canonical sets validate',()=>{const r=validate(c,b);assert.equal(r.questions,c.sets.reduce((n,e)=>n+e.count,0))});
+test('rendered quiz tuples equal canonical question data',()=>{for(const bank of b){const h=quiz(bank,read('.pi/skills/math-quiz-authoring/assets/quiz-template.html'));const a=h.indexOf('const qs='),z=h.indexOf('const TOTAL=',a);assert.deepEqual(JSON.parse(h.slice(a+9,z).trim().replace(/;$/,'')),bank.questions.map(q=>[q.label,q.prompt_html,q.options_html,q.answer_index,q.explanation_html]))}});
+test('reject dangerous or malformed HTML',()=>{for(const s of ['<script>x</script>','<svg onload="x">','<span onclick="x">bad</span>','<img src="https://x.test">','<span>bad','</span>'])assert.throws(()=>fragment(s));assert.equal(fragment('<span class="math">1+1</span>'),'<span class="math">1+1</span>')});
+test('reject duplicate ID and metadata drift',()=>{assert.throws(()=>validate({...c,sets:[c.sets[0],c.sets[0]]},[b[0],b[0]]));assert.throws(()=>validate(c,b.map((x,i)=>i?x:{...x,count:999})))});
+test('new grade and topic appear automatically',()=>{const e={...c.sets[0],id:'demo-new',stage:'初中',grade:'七年级',topic:'有理数',path:'questions/middle/grade-07/general/undated/semester-1/practice/01-new.html',count:1};const next={...c,sets:[...c.sets,e]};const h=index(next,read('templates/index.html'));assert.match(h,/value="七年级"/);assert.match(h,/value="有理数"/);assert.ok(h.includes(e.path));assert.ok(readme(next,read('README.md')).includes(e.path))});

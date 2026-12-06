@@ -45,8 +45,8 @@ catalog.json schema_version=1：每套 id、path 唯一且稳定；title、count
 
 ## 7. 维护与发布工作流
 读取源 → 建立提取台账 → 分类/分套 → 逐题独立验算 → 结构化题集 → 渲染 → QA → 更新目录 → 发布验证。
-新增练习优先使用 Skill 的 assets/quiz-template.html 和 scripts/build_quiz.py；示例 JSON 是纯文本生产输入；全库另有 V1.1 历史渲染镜像，两个 schema 不得混用。
-新增/修改题集同时检查 catalog.json、README（题数/链接/徽章）、index.html（首页卡片、统计、筛选选项）；未建立生成器时人工同步。禁止为了更新文档而把未完成项目标为已完成。
+新增练习以 Skill 纯文本生产 JSON 为输入，使用 scripts/add-set.mjs 登记 canonical bank；统一模板由 scripts/build-site.mjs 渲染。
+新增/修改题集后运行统一生成器，检查 catalog.json、README 和首页一致性。禁止为了更新文档而把未完成项目标为已完成。
 发布前使用相对路径链接，适配 GitHub 项目 Pages 子路径；保留 .nojekyll。页面上线必须用真实 URL 验证，不把 push 成功当成 Pages 成功。
 
 ## 8. Verification / Definition of Done
@@ -57,8 +57,8 @@ catalog.json schema_version=1：每套 id、path 唯一且稳定；title、count
 - 检查无法执行时标 NOT_RUN 或 BLOCKED，报告原因；已执行且通过才标 PASS。禁止编造测试日志、哈希或上线结果。
 - 最终交付报告至少含新增套数/题数、来源覆盖、改编/冲突、文件链接、commit、测试/权限/部署限制及待处理项。
 
-## 9. V1.1 结构化镜像契约
-每个 catalog 条目必须包含唯一 data_path：bank/sets/{id}.json；保持原 HTML、路径和存储键不变，历史渲染内容以 legacy-rendered-html-v1 镜像无损保存。题目 ID 为套卷 ID + 原序号，不随未来内容修订无故变化。读取 [bank/README.md](bank/README.md)。新增题集先登记 data_path，运行 `node scripts/question-bank.mjs --write-missing`；发布前执行 `node scripts/question-bank.mjs --check` 与 `node --test scripts/question-bank.test.mjs`。镜像不得独立编辑或无授权覆盖，出现漂移先审查差异；结构通过不等同数学、版权或浏览器验收。数据含历史 HTML 片段，不直接注入不可信 DOM。
+## 9. V1.2 数据驱动发布契约
+catalog.json + bank/sets/{id}.json 是唯一发布源。questions/、index.html、README 的 CATALOG 区段均由 scripts/build-site.mjs 确定性生成，不手改成品；新题按 Skill 纯文本格式编写，经权利确认后用 scripts/add-set.mjs 导入。既有内容修订保留 ID，变更答案/题序/时长必须提高 version 与更新 storage_key。发布前运行 build-site --write、--check、node --test scripts/*.test.mjs，检查 Actions；新增学段/年级/专题由目录自动生成，无需编辑首页模板。Pages 仅部署 dist 白名单，禁止将整个仓库作为 artifact。详见 bank/README.md。数学审校、版权和浏览器回归仍是独立门禁。
 
 ## 10. 复用 Skill
 入口 [.pi/skills/math-quiz-authoring/SKILL.md](.pi/skills/math-quiz-authoring/SKILL.md)。依据任务按需读取 references，不必一次加载全部。Skill 自带模板、输入样例与标准库生成脚本。修改 Skill 时避免同步覆盖已有成品题集；升级后用小样例 smoke test，再以实际浏览器验证。

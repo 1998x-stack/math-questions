@@ -21,14 +21,16 @@ Math Questions 面向学生、教师与课程设计者，提供无需安装、�
 
 ## 练习目录
 
-| 学段 / 类型 | 练习 | 题数 | 限时 | 入口 |
+<!-- CATALOG:START -->
+| 学段 / 年级 / 教材 | 练习 | 题数 | 限时 | 入口 |
 |---|---|---:|---:|---|
 | 小学 / 五年级下 / 上海沪教版 | 数与代数 · 概念辨析 | 20 | 15 分钟 | [HTML](questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/01-number-algebra.html) |
 | 小学 / 五年级下 / 上海沪教版 | 计算能力 · 专项训练 | 20 | 20 分钟 | [HTML](questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/02-computation.html) |
 | 小学 / 五年级下 / 上海沪教版 | 几何与应用 · 综合训练 | 20 | 25 分钟 | [HTML](questions/primary/grade-05/shanghai-hujiao/2023-2024/semester-2/final-prediction/03-geometry-applications.html) |
-| 跨年级 / 数学拓展 | 累乘符号 · 专项练习 | 15 | 12 分钟 | [HTML](questions/topics/sequences/product-notation/01-practice.html) |
+| 跨年级 / 拓展 / 不限 | 累乘符号 · 专项练习 | 15 | 12 分钟 | [HTML](questions/topics/sequences/product-notation/01-practice.html) |
 
-当前收录 4 套、75 题。上海系列 60 题由用户提供的五年级下学期预测卷拆分改编；累乘专题为独立练习，不属于该预测卷。
+当前收录 4 套、75 题。
+<!-- CATALOG:END -->
 
 > GitHub 的文件预览不是运行中的网页。下载 HTML 后在浏览器打开，或按下文启用 GitHub Pages。
 
@@ -82,23 +84,37 @@ math-questions/
 
 ## GitHub Pages
 
-仓库根目录已按静态网站组织。仓库管理员可进入 **Settings → Pages → Build and deployment → Deploy from a branch**，选择 `main` 和 `/ (root)` 后保存。部署成功后，预期站点为 https://1998x-stack.github.io/math-questions/ 。未确认部署成功前，该网址仅为预期地址。
+[预期在线入口](https://1998x-stack.github.io/math-questions/) · [部署工作流](.github/workflows/pages.yml) · [Actions](https://github.com/1998x-stack/math-questions/actions)
+
+使用 GitHub Actions 发布白名单 dist/ 目录（首页、catalog、已登记练习），不部署 bank、脚本或 Skill。首次需要管理员在 Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**，然后运行 Pages 工作流。只有工作流成功且 URL 可访问才视为部署成功。
 
 ## 自动化题库生产 Skill
 
 仓库内置 [math-quiz-authoring](.pi/skills/math-quiz-authoring/SKILL.md)：从源题提取、数学审校、分类、结构化输入到独立 HTML 渲染与发布检查。包含可复用模板、JSON Schema、原创输入样例及 Python 标准库生成脚本。新增试卷先遵循 AGENTS.md；既有成品无需迁移。生成脚本只执行结构校验及渲染，不等同数学审校或浏览器验收。
 
-## V1.1 · 结构化题库
+## V1.2 · 数据驱动题库（Extendable）
 
-已将全部 75 道历史习题无损迁移为 [结构化 JSON 镜像](bank/README.md)，保留四份原 HTML、原题序、答案、公式及八张内嵌图。catalog.json 的 data_path 可用于机器检索；通过 `node scripts/question-bank.mjs --check` 校验镜像与 HTML 一致。当前仍以原 HTML 为运行时来源；下一阶段再进行数据驱动生成和 CI。
+`bank/sets/*.json` + `catalog.json` 是发布事实源；题集 HTML、首页筛选/卡片、README 目录与数量由统一模板生成。新增学段、年级、专题自动加入导航，无需手工重写页面。历史题目内容、八张图、原 URL 和状态键保留。
+
+```sh
+node scripts/build-site.mjs --check
+node --test scripts/*.test.mjs
+# 新增：使用 Skill 的 authoring JSON，先确认权利，再登记
+node scripts/add-set.mjs /path/to/new-set.json questions/topics/domain/topic/01-practice.html --rights-confirmed
+node scripts/build-site.mjs --write
+node scripts/build-site.mjs --check
+node scripts/build-site.mjs --dist
+```
+
+`--check` 不写文件，`--write` 生成受控输出，`--dist` 仅在生成结果一致时组装发布目录。查看 [数据契约](bank/README.md)。自动化结构检查不代替数学验算、权利审查或浏览器测试。
 
 ## 路线图
 
 - [x] 首批小学五年级专题与累乘符号专项
 - [x] 可扩展的目录、首页与机器可读目录
 - [x] V1.1 历史题目级 JSON 镜像、无损迁移与结构校验
-- [ ] V1.2 统一数据驱动生成器与发布门禁
-- [ ] 自动内容校验与浏览器端回归 CI
+- [x] V1.2 统一数据驱动生成器、动态目录与发布门禁
+- [x] 自动结构校验与浏览器端回归工作流（执行状态见 Actions）
 - [ ] 按年级、知识点、难度组合组卷
 - [ ] 初中、高中与数学竞赛专题
 

@@ -36,3 +36,7 @@ python3 .pi/skills/math-quiz-authoring/scripts/build_quiz.py \
 
 ## 完成交付
 报告表格：套卷 ID / 分类 / 数量 / 限时 / 文件路径 / 源题覆盖；另列改编、冲突、授权、测试证据、远端提交与未完成项。失败时提供可复现错误与最小修复建议，不能把计划写成已执行。
+
+
+## V1.2 发布源升级（优先于历史发布步骤）
+生产 JSON 按 assets/example-set.json 编写，确认第三方公开发布权利后，从仓库根目录运行 `node scripts/add-set.mjs input.json questions/.../01-topic.html --rights-confirmed`。再运行 `node scripts/build-site.mjs --write`、`--check` 与 `node --test scripts/*.test.mjs`；不手改生成 HTML，不再把历史镜像反向提取当作新题流程。新增学段、年级、专题自动进入首页和 README 目录。`build_quiz.py` 仍可用于本地临时试练，但不是正式发布源。Pages 仅发布 `dist/`；首次由管理员启用 GitHub Actions，查真实部署状态。
